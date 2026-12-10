@@ -1,0 +1,262 @@
+:root
+{
+    --coricone: #075E54;
+    --corprimaria: #128C7E;
+    --coriconehover: #00a53c;
+    --cormensagem: #DCF8C6;
+    --azul: #34B7F1;
+    --corinterface: #ECE5DD;
+    --corinterface2: #d6cfc4;
+    --branco: #ece9e5;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    background-color: var(--corinterface);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.template-area
+{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+        "aside";
+}
+/**/
+
+footer
+{
+    display: none;
+}
+
+/* Inicio Aside */
+aside
+{
+    height: 100vh;
+    grid-area: aside;
+    border: 1px solid black;
+}
+
+.options
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.bi-arrow-left-short
+{
+    position: absolute;
+    left: 2%;
+    font-size: 2em;
+}
+
+.bi-person-circle
+{
+    font-size: 5em;
+}
+
+.option
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 80%;
+    border: 1px solid black;
+    border-radius: 10px;
+    position: relative;
+    gap: 10%;    
+}
+
+.option:hover
+{
+    background-color: var(--corinterface);
+    transform: scale(1.05);
+    transition: 0.1s;
+    cursor: pointer;
+}
+
+.margin
+{
+    font-size: 2em;
+    margin-left: 10%;
+}
+
+.option-text
+{
+    flex-direction: column;
+}
+
+.option4
+{
+    position: absolute;
+    justify-content: center;
+    width: 50%;
+    bottom: 1%;
+    color: red;
+    text-decoration: none;
+}
+
+.option4 i
+{
+    font-size: 1.5em;
+}
+/* Fim Aside */
+
+/* Inicio Main */
+main
+{
+    display: none;
+}
+/* Fim Main */
+
+@media(min-width: 769px) /* Desktop */
+{
+.template-area
+{
+    display: grid;
+    grid-template-columns: 5% 25% 70%;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+        "footer aside main";
+}
+
+.bi-arrow-left-short
+{
+    display:none; 
+}
+
+footer
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: footer;
+    background-color: var(--corinterface2);
+    color: white;
+    padding: 1%;
+}       
+
+footer i
+{
+    font-size: 1.2em;
+}
+
+footer i:hover
+{
+    background-color: rgb(190, 190, 190);
+    border-radius: 10px;
+    padding: 1px 3px;
+    cursor: pointer;
+}
+
+.div-footer
+{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 1.2em;
+        width: 2%;
+        gap: 10px;
+
+        position: fixed; 
+        top: 1%;
+}
+
+.footer-icon
+{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.footer-icon a
+{
+    text-decoration: none;
+    color: black;
+}
+
+aside
+{
+    height: 100vh;
+    grid-area: aside;
+    border: 1px solid black
+    
+}
+
+.options
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.bi-person-circle
+{
+    font-size: 5em;
+}
+
+.option
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 80%;
+    border: 1px solid black;
+    border-radius: 10px;
+    position: relative;
+    gap: 10%;    
+}
+
+.option:hover
+{
+    background-color: var(--corinterface);
+    transform: scale(1.05);
+    transition: 0.1s;
+    cursor: pointer;
+}
+
+.margin
+{
+    font-size: 2em;
+    margin-left: 10%;
+}
+
+.option-text
+{
+    flex-direction: column;
+}
+
+.option4
+{
+    position: absolute;
+    justify-content: center;
+    width: 20%;
+    bottom: 1%;
+    color: red;
+    text-decoration: none;
+}
+
+.option4 i
+{
+    font-size: 1.5em;
+}
+
+main
+{
+    height: 100vh;
+    grid-area: main;
+    background-color: var(--corinterface2);
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}

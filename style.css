@@ -1,0 +1,855 @@
+:root
+{
+    --coricone: #075E54;
+    --corprimaria: #128C7E;
+    --coriconehover: #00a53c;
+    --cormensagem: #DCF8C6;
+    --azul: #34B7F1;
+    --corinterface: #ECE5DD;
+    --corinterface2: #d6cfc4;
+    --branco: #ece9e5;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    background-color: var(--corinterface);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.template-area
+{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 7% 3% 1fr 6%;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+}
+
+/* Fim da Parte Importante *//*⚠ Mexa somente se souber oque está fazendo ⚠*/
+
+/* Inicio do Header */
+header
+{
+    display: flex;
+    flex-direction: column;
+    grid-area: header;
+    background-color: var(--coricone);
+    color: white;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    gap: 1%;
+}
+
+header input
+{
+    height: 20px;
+    width: 90%;
+    border-radius: 10px;
+    border: none;
+}
+
+.header
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 60%;
+    gap: 5%;
+}
+
+#logo
+{
+    position: absolute;
+    left: 2%;
+    font-size: 1.1em;
+    text-decoration: none;
+    color:#00a53c;
+}
+
+.header i
+{
+    font-size: 1.1em;
+}
+
+.bi-three-dots-vertical
+{
+    position: absolute;
+    right: 1%;
+}
+
+.bi-camera
+{
+    position: absolute;
+    right: 7.5%;
+}
+
+/* Fim do Header */
+
+/* Inicio do Nav */
+nav
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-area: nav;
+    background-color: var(--corprimaria);
+    color: white;
+    text-align: center;
+}
+
+.cards
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.card
+{
+    background-color: #25D366;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;   
+    border: none;      
+    outline: none;      
+    box-shadow: none;  
+}
+
+.card p
+{
+    margin: 0;
+}
+
+/* Fim do Nav */
+.div-none1
+{
+    display: none;
+}
+/* Inicio do Main */
+main
+{
+    grid-area: main;
+    padding: 20px; 
+}
+
+.ramos
+{
+    display: flex;
+    flex-direction: row;
+    background-color: #dbd4cc;
+    border-radius: 10px;
+    padding: 1%;
+    padding-left: 2%;
+    gap: 5%;
+    border: none;      
+    outline: none;      
+    box-shadow: none; 
+}
+
+.ramos p
+{
+    margin: 0;  
+}
+
+.chats
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.chat
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+    background-color: #DCF8C6;
+    color: black;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;      
+    outline: none;      
+    box-shadow: none; 
+}
+
+.chat p
+{
+    margin: 0;
+    padding: 0;
+}
+
+.chat-pfp
+{
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+}
+
+.chat-pfp i
+{
+    font-size: 2em;
+}
+
+.chat-info
+{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.hora
+{
+    font-size: 0.8em;
+    color: gray;
+}
+
+.grupos
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+}
+
+.grupo
+{
+    padding: 1%;
+    background-color: var(--corinterface);
+    border-radius: 10px;
+}
+
+.grupo:hover
+{
+    background-color: var(--corinterface2);
+    transform: scale(1.01);
+    transition: 0.1s;
+    cursor: pointer;
+}
+
+/* Fim do Main */
+.div-none2
+{
+    display: none;
+    position: relative;
+}
+
+
+/* Inicio do Footer */
+footer
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+    grid-area: footer;
+    background-color: #075E54;
+    color: white;
+    padding: 1%;
+}       
+
+footer i
+{
+    font-size: 1.2em;
+}
+
+footer p
+{
+    margin: 0;
+    padding: 0;
+    font-size: 0.8em;
+}
+
+footer i:hover
+{
+    background-color: rgb(190, 190, 190);
+    border-radius: 10px;
+    padding: 1px 3px;
+    cursor: pointer;
+}
+
+.div-footer
+{
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1em;
+}
+
+.footer-icon
+{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.footer-icon a
+{
+    text-decoration: none;
+    color: black;
+}
+
+.bi-chat-left-text-fill
+{
+    background-color: rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 1px 3px;
+}
+
+.bi-people-fill
+{
+    background-color: rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 1px 3px;
+}
+
+.bi-telephone-fill
+{
+    background-color: rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 1px 3px;    
+}
+
+#naouseesseiddenovo
+{
+    background-color: rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 1px 3px;  
+}
+
+/* Fim do Footer */
+
+/* Inicio dos Medias Queries */
+@media(min-width: 481px) /* Tablet */
+{
+
+    .template-area
+    {
+        overflow: hidden;
+        display: grid;
+        height: 100vh;
+        grid-template-columns: 5% 40% 60% ; 
+        grid-template-rows: 7% 3% 1fr;
+        grid-template-areas:"footer header none1"
+                            "footer nav none2"
+                            "footer main none2";
+    }
+
+    header
+    {
+        padding: 0;
+        margin:0;
+        justify-content: center; 
+        align-items: center; 
+        background-color: var(--branco);
+        width: 100%;
+    }
+
+    header input
+    {
+        height: 40%;
+        width: 75%;
+    }
+
+    .header
+    {
+        justify-content:center;
+        align-items: center;
+        color: black;
+        height: 50%;
+        gap: 5%;
+    }
+
+    #logo
+    {
+        margin-right: 10%;
+        color:var(--coriconehover);
+        font-size: 1.1em;
+    }   
+
+    .div-none1
+    {
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        grid-area: none1;
+        border: 1px solid black;
+    }
+
+    nav
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--branco);
+        margin:0;
+    }
+
+    .cards
+    {
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .card
+    {
+        color: gray;
+        border: 1px solid rgb(180, 180, 180);
+        border-radius: 10px;
+        background-color:var(--branco);
+        width: 100%;
+    }
+
+    main
+    {
+        margin-top: 1.5%;
+        padding-top:0;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+        background-color: var(--branco);
+    }
+
+    .chats
+    {
+        width: 100%;
+        min-height:0;
+        overflow-y: auto;
+    }
+
+    .chat
+    {
+        background-color: var(--corinterface);
+    }
+
+    .chat:hover
+    {
+        background-color: var(--corinterface2);
+    }
+
+    .div-none2
+    {
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        font-size: 1.5em;
+        color: gray;
+        grid-area: none2;
+        border: 1px solid black
+    }
+
+    footer
+    {   
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        background-color: var(--corinterface2);
+        width: 2%;
+
+        position: fixed; 
+        top: 0;
+    }
+
+    .div-footer
+    {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 10;
+    }
+
+    .div-footer a
+    {
+        color: rgb(110, 110, 110);
+        margin-bottom: 10%;
+    }
+
+    .div-footer a p
+    {
+        display: none;
+    }
+
+    .footer-icon
+    {
+        margin-bottom: 25%;
+    }
+}
+
+@media(min-width: 769px) /* Desktop */
+{
+
+    .template-area
+    {
+        display: grid;
+        height: 100vh;
+        grid-template-columns: 4% 25% 1fr ; 
+        grid-template-rows: 10% 3% 86%;
+        grid-template-areas:"footer header none1"
+                            "footer nav none2"
+                            "footer main none2";
+        background-color: var(--branco);
+    }
+
+    header
+    {
+        position: relative;
+        padding: 0;
+        margin:0;
+        justify-content: center; 
+        align-items: center; 
+        background-color: var(--branco);
+        padding-bottom: 1%;
+        width: 100%;
+    }
+
+    header input
+    {
+        height: 40%;
+        width: 75%;
+    }
+
+    .header
+    {
+        justify-content:center;
+        align-items: center;
+        color: black;
+        height: 60%;
+        width: 100%;
+        gap: 10%;
+    }
+
+    #logo
+    {
+        position: absolute;
+        left: 5%;
+        color:var(--coriconehover);
+        font-size: 1.1em;
+        text-decoration: none;
+    }   
+
+    .header i
+    {
+        position: absolute;
+        right: 7.5%;
+        font-size: 1.1em;
+    }
+
+    .header i:hover
+    {
+        color: rgb(95, 95, 95);
+        transform:scale(1.1);
+        transition: 0.1s;
+        cursor: pointer;
+    }
+
+    .bi-camera
+    {
+        display: none;
+    }
+
+    .bi-three-dots-vertical
+    {
+        display: initial; /* Restaura o Valor de Exibição Original */
+    }
+
+    .div-none1
+    {
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        grid-area: none1;
+        border: 1px solid black;
+    }
+
+    nav
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--branco);
+        margin:0;
+        padding-top: 2%;
+    }
+
+    .cards
+    {
+        justify-content: center;
+        align-items: center;
+        width: 90%;
+    }
+
+    .card
+    {
+        color: gray;
+        border: 1px solid rgb(180, 180, 180);
+        border-radius: 10px;
+        background-color:var(--branco);
+    }
+
+    .card:hover
+    {
+        background-color: var(--corinterface);
+        transform: scale(1.05);
+        transition: 0.1s;
+    }
+
+    main
+    {
+        padding-top: 1%;
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+        background-color: var(--branco);
+    }
+
+    .ramos
+    {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .ramos:hover
+    {
+        background-color: rgb(175, 175, 175);
+        transform: scale(1.01);
+        transition: 0.2s;
+    }
+
+    .chats
+    {
+        width: 100%;
+        min-height:0;
+        overflow-y: auto;
+    }
+
+    .chat
+    {
+        background-color: var(--corinterface);
+        background: none; 
+        border: none; 
+        padding: 0; 
+        font: inherit; 
+        color: inherit; 
+        cursor: pointer;
+    }
+
+    .chat:hover
+    {
+        background-color: var(--corinterface2);
+        transform: scale(1.01);
+        transition: 0.1s;
+        cursor: pointer;
+    }
+
+    .chats::-webkit-scrollbar /* Serve só pra tirar o scroll visual sem tirar sua fncionalidade */
+    {
+        display: none;
+    }
+
+    .seu-elemento
+    {
+        scrollbar-width: none;
+    }
+
+    .div-none2
+    {
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        font-size: 1.5em;
+        color: gray;
+        grid-area: none2;
+        border: 1px solid black
+    
+    }
+
+    .div-none2 a
+    {
+        color: black;
+        position: absolute;
+        right: 10%;
+        bottom: 5%;
+        z-index: 1;
+        font-size: 2em;
+    }
+
+    .div-none2 a:hover
+    {
+        transform: scale(1.1);
+        transition: 0.2s;
+        color: rgb(15, 15, 15);
+    }
+
+    footer
+    {   
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        background-color: var(--corinterface2);
+        font-size: 1.1em;
+        width: 2%;
+
+        position: fixed; 
+        top: 0;
+    }
+
+    .div-footer
+    {
+        display: flex;
+        flex-direction: column;
+
+        position: fixed;
+        top: 10;
+    }
+
+    .div-footer a
+    {
+        color: rgb(110, 110, 110);
+        margin-bottom: 10%;
+    }
+
+    .div-footer a:hover
+    {
+        transform: scale(1.1);
+        transition: 0.1s;
+    }
+}
+/* Fim dos Media Queries */
+
+/* Modal */
+
+.div-none2 .modal {
+    position: absolute;
+    inset: 0; /* equivale a top: 0; right: 0; bottom: 0; left: 0; */
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+    background-color: var(--corinterface);
+    z-index: 2;
+}
+
+.div-none2 .modal:not([open]) {/* Só exibe quando o atributo open estiver presente (via modal.show()) */
+    display: none;
+}
+
+.div-none2 .modal[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+dialog:modal
+{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    z-index: 2;
+}
+
+.input
+{
+    position: absolute;
+    width: 95%;
+    bottom: 1%;
+    border-top: 1px solid black;
+}
+
+.input input
+{
+    width: 95%;
+}
+
+.conversas
+{
+    position: absolute;
+    bottom: 15%;
+    right: 5%;
+
+}
+
+.conversas li
+
+{
+    background-color: var(--cormensagem);    
+    list-style-type: none;   
+    border-radius: 10px;
+    min-width: 100px;
+}
+/* Novo Contato */
+
+.body2
+{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main2
+{
+    height: 75vh;
+    width: 25vw;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+form
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.novo_a
+{
+    margin-top: 3%;
+    text-align: center;
+    background-color: #075E54;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+}
+
+.novo_a:hover
+{
+    background-color: #00a53c;
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+
+.info
+{
+    text-align: start;
+}
+/* Feito por: Gustavo Lima, da Terra */
